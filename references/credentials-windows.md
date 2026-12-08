@@ -4,7 +4,7 @@
 
 ## 首次配置
 
-在自己的交互终端执行以下命令。仅在出现输入提示后输入 Key。需要生成 Key 时，可在已登录的 [API Key 页面](https://docs.zh0uyuan.com/keys) 操作。
+在自己的交互终端执行以下命令。仅在出现输入提示后输入 Key。需要生成 Key 时，可在已登录的 [API Key 页面](https://docs.gdata.tech/keys) 操作。
 
 ```powershell
 python.exe .\bin\configure_key.py --prompt

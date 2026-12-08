@@ -33,7 +33,7 @@ class LocalTests(unittest.TestCase):
             make_public(folder, dir_mode)
 
     def test_origin_rules(self):
-        self.assertEqual(local.origin_from({}), 'https://docs.zh0uyuan.com')
+        self.assertEqual(local.origin_from({}), 'https://docs.gdata.tech')
         for ok in ('http://127.0.0.1:8080', 'https://localhost'):
             self.assertEqual(local.origin_from({'DOCS_ORIGIN': ok}), ok)
         for bad in ('https://evil.example', 'http://127.0.0.1:0', 'http://127.0.0.1.evil.com'):

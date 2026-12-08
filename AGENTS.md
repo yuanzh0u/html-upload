@@ -62,7 +62,7 @@
 - **不碰真实环境：**
   - 测试只用临时 HOME 和假 Key；
   - 不读真实的 `~/.config/docs/api-key` 和 `~/docs/`；
-  - 不访问生产站点 `docs.zh0uyuan.com`；
+  - 不访问生产站点 `docs.gdata.tech`；
   - 不提交密钥或运行数据。
 - **只读使用 `../docs-service`：** 那边可能有另一个会话正在开发。不改它的文件，也不在里面切分支。
 

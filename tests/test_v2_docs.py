@@ -70,4 +70,4 @@ class DocTests(unittest.TestCase):
                 with self.subTest(file=name, word=word):
                     self.assertNotIn(word, text)
         for text in (self.refs['credentials-posix.md'], local.KEY_GUIDANCE):
-            self.assertIn('https://docs.zh0uyuan.com/keys', text)
+            self.assertIn('https://docs.gdata.tech/keys', text)
