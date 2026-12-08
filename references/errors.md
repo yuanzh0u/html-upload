@@ -7,7 +7,7 @@
 | `invalid_request` | 400 | 参数或请求字段不合法 | 请求格式不合法，请检查参数 |
 | `summary_required` | 400 | 缺少必填摘要 | 请修正摘要 |
 | `summary_too_long` | 400 | 摘要超出 1000 个 Unicode 字符 | 请修正摘要 |
-| `unauthorized` | 401 | Key 无效、已重新生成或用户已删除，同形返回 | 登录后打开 https://docs.zh0uyuan.com/keys（「API Key」页面）生成或重新生成 Key，明文只显示一次；不要把 Key 贴进聊天，也不要写进带明文的命令或 shell history |
+| `unauthorized` | 401 | Key 无效、已重新生成或用户已删除，同形返回 | 登录后打开 https://docs.gdata.tech/keys（「API Key」页面）生成或重新生成 Key，明文只显示一次；不要把 Key 贴进聊天，也不要写进带明文的命令或 shell history |
 | `not_found` | 404 | 文档不存在、被删除或不属于用户 | 文档不存在或无权限 |
 | `idempotency_conflict` | 409 | 同幂等键对应不同请求体 | 先确认是否为新内容，确认后才可加 --new |
 | `file_too_large` | 413 | HTML 或请求体过大 | 请修正文件 |

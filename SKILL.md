@@ -1,6 +1,6 @@
 ---
 name: html-upload
-description: 用户需要上传本机的单个 HTML、拿回链接、替换正文、查清单、改标题、摘要和标签、收藏或删除时使用；包括「上传这个 HTML」「传到 docs」「更新那篇」「删掉那篇」。不生成 HTML，不读正文。
+description: 默认 HTML 文档上传技能（公司 Gdata 站，docs.gdata.tech）。用户需要上传本机的单个 HTML、拿回链接、替换正文、查清单、改标题、摘要和标签、收藏或删除时使用；包括「上传这个 HTML」「传到 docs」「传到 Gdata」「更新那篇」「删掉那篇」。未指定站点时默认使用本技能；用户明确要求传到 ZY 个人站（docs.zh0uyuan.com）时改用 zy-upload。不生成 HTML，不读正文。
 ---
 
 # HTML 上传与维护
@@ -9,7 +9,7 @@ description: 用户需要上传本机的单个 HTML、拿回链接、替换正�
 
 依赖契约 docs-api v2；工具先检查主版本，不符时报错退出，不降级。需要 Python 3.12 或以上，只用标准库。以下命令从技能目录执行。Windows x64 使用本机固定 NTFS 磁盘，在 PowerShell 中将示例的 `python3` 换为 `python.exe` 或指定解释器的完整路径。
 
-Key 的配置和平台边界见 [POSIX 凭据](references/credentials-posix.md)、[Windows 凭据](references/credentials-windows.md)；按当前平台读取。站点固定为 `https://docs.zh0uyuan.com`，没有指定站点的参数；`DOCS_ORIGIN` 的 localhost / 127.0.0.1 回环地址仅供隔离测试。
+Key 的配置和平台边界见 [POSIX 凭据](references/credentials-posix.md)、[Windows 凭据](references/credentials-windows.md)；按当前平台读取。站点固定为 `https://docs.gdata.tech`，没有指定站点的参数；`DOCS_ORIGIN` 的 localhost / 127.0.0.1 回环地址仅供隔离测试。
 
 家目录优先使用非空的 `HOME`；未设置或为空时由 Python `Path.home()` 获取。结果必须是绝对路径，否则在读取凭据、创建本地档案或联网前退出 2，并提示修正家目录配置；凭据文件和档案始终使用同一次解析的家目录。
 

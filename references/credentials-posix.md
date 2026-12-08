@@ -1,6 +1,6 @@
 # POSIX 凭证
 
-登录后打开 https://docs.zh0uyuan.com/keys（「API Key」页面）生成或重新生成 Key，明文只显示一次。不要把 Key 贴进聊天，不要写进带明文的命令或 shell history。
+登录后打开 https://docs.gdata.tech/keys（「API Key」页面）生成或重新生成 Key，明文只显示一次。不要把 Key 贴进聊天，不要写进带明文的命令或 shell history。
 
 来源顺序：已设置的 DOCS_API_KEY（空也不回退），否则 ~/.config/docs/api-key，否则引导并退出 2。环境来源无效不读文件。Publishable Key 与用户上传 Key 是两种凭证；不用 OpenClaw secrets。
 

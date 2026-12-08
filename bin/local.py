@@ -8,9 +8,9 @@ import stat
 import private_fs as fs
 from fields import MAX_HTML, MAX_SOURCE_INFO, FieldError, clean_title
 
-PRODUCTION = 'https://docs.zh0uyuan.com'
+PRODUCTION = 'https://docs.gdata.tech'
 KEY_CONTENT = '要发送的内容里出现了你的 API Key，已停止。请先删掉再试。'
-KEY_GUIDANCE = '登录后打开 https://docs.zh0uyuan.com/keys（「API Key」页面）生成或重新生成 Key，明文只显示一次；不要把 Key 贴进聊天，也不要写进带明文的命令或 shell history'
+KEY_GUIDANCE = '登录后打开 https://docs.gdata.tech/keys（「API Key」页面）生成或重新生成 Key，明文只显示一次；不要把 Key 贴进聊天，也不要写进带明文的命令或 shell history'
 
 
 class Stop(Exception):
